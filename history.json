@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-08-26T07:51:33.210951",
-    "type": "error",
-    "message": "⚠️ 肥肥ssl 检测失败"
-  },
-  {
     "time": "2026-08-26T07:51:36.477592",
     "type": "error",
     "message": "⚠️ 今天不洗头 检测失败"
@@ -998,5 +993,10 @@
     "time": "2026-12-27T13:47:10.251074",
     "type": "live_start",
     "message": "🎉 Sayonal_ 开播了！\n标题: 好久不见\n🔗 https://live.douyin.com/32062056217"
+  },
+  {
+    "time": "2026-12-27T18:40:28.726991",
+    "type": "live_end",
+    "message": "🏁 Sayonal_ 下播了"
   }
 ]
